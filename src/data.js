@@ -10,7 +10,7 @@ export const profile = {
   location: 'Indore, Madhya Pradesh, India',
   email: 'gouravpatidar9960@gmail.com',
   linkedin: 'https://linkedin.com/in/gourav-patidar-b85981231',
-  github: 'https://github.com/gourav-patidar',
+  github: 'https://github.com/gourav-028',
   resumeUrl: '/Gourav_Patidar_Resume.pdf',
   tagline: 'React.js · Vue.js · JavaScript · Python',
   // Roles cycled by the typewriter in the hero
